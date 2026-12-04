@@ -1,0 +1,119 @@
+
+.formularioSeccion {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.formularioCabecera {
+    margin-bottom: 25px;
+}
+
+.formularioCabecera h2 {
+    color: #173F35;
+    font-size: 26px;
+    margin: 0 0 8px;
+}
+
+.formularioCabecera p {
+    color: #777;
+    font-size: 14px;
+    margin: 0;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: white;
+    padding: 30px;
+    border: 1px solid #e5e9e5;
+    border-radius: 14px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo label {
+    color: #173F35;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #d5ddd6;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    border-color: #28634D;
+}
+
+.campo textarea {
+    min-height: 180px;
+    resize: vertical;
+    font-family: monospace;
+}
+
+.ayuda {
+    color: #888;
+    font-size: 12px;
+}
+
+.botonCrear {
+    background-color: #28634D;
+    color: white;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botonCrear:hover {
+    background-color: #173F35;
+}
+
+.mensajeExito {
+    padding: 12px 15px;
+    background-color: #e4f4e8;
+    color: #176B45;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.mensajeError {
+    padding: 12px 15px;
+    background-color: #fde8e7;
+    color: #b42318;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .formulario {
+        padding: 20px;
+    }
+
+    .formularioCabecera h2 {
+        font-size: 22px;
+    }
+
+    .botonCrear {
+        width: 100%;
+    }
+}

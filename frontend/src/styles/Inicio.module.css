@@ -1,0 +1,48 @@
+.inicio {
+    width: 100%;
+    background-color: #f0f5f1;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.bienvenida {
+    margin-bottom: 30px;
+}
+
+.bienvenida h1 {
+    color: #173F35;
+    font-size: 30px;
+}
+
+.tarjeta {
+    background: white;
+    border: 1px solid #e5e9e5;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.acceso {
+    display: block;
+    padding: 24px;
+    background: white;
+    border: 1px solid #e5e9e5;
+    border-radius: 14px;
+    text-decoration: none;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.acceso:hover {
+    border-color: #28634D;
+    transform: translateY(-3px);
+}
+
+.acceso h3 {
+    color: #28634D;
+    margin: 0 0 10px;
+}
+
+.acceso p {
+    color: #777;
+    font-size: 14px;
+    margin: 0;
+}

@@ -1,0 +1,105 @@
+
+{
+  "superficie_ha": 13.599951001711283,
+  "parcelas": [
+    {
+      "refcat": "16255A50900025",
+      "ha_dentro": 0.3671,
+      "pct_finca": 2.6989,
+      "pct_parcela": 13.5138
+    },
+    {
+      "refcat": "16255A50900026",
+      "ha_dentro": 1.0908,
+      "pct_finca": 8.0207,
+      "pct_parcela": 52.0613
+    },
+    {
+      "refcat": "16255A50900027",
+      "ha_dentro": 1.943,
+      "pct_finca": 14.2866,
+      "pct_parcela": 39.6586
+    },
+    {
+      "refcat": "16255A50900041",
+      "ha_dentro": 2.7674,
+      "pct_finca": 20.3485,
+      "pct_parcela": 56.3075
+    },
+    {
+      "refcat": "16255A50900042",
+      "ha_dentro": 0.6885,
+      "pct_finca": 5.0628,
+      "pct_parcela": 100.0
+    },
+    {
+      "refcat": "16255A50900043",
+      "ha_dentro": 1.3144,
+      "pct_finca": 9.6651,
+      "pct_parcela": 100.0
+    },
+    {
+      "refcat": "16255A50900048",
+      "ha_dentro": 1.4594,
+      "pct_finca": 10.7312,
+      "pct_parcela": 99.668
+    },
+    {
+      "refcat": "16255A50900049",
+      "ha_dentro": 1.3256,
+      "pct_finca": 9.7475,
+      "pct_parcela": 92.1037
+    },
+    {
+      "refcat": "16255A50900050",
+      "ha_dentro": 0.5918,
+      "pct_finca": 4.3511,
+      "pct_parcela": 36.1707
+    },
+    {
+      "refcat": "16255A50900051",
+      "ha_dentro": 0.0208,
+      "pct_finca": 0.1532,
+      "pct_parcela": 1.0223
+    },
+    {
+      "refcat": "16255A50909011",
+      "ha_dentro": 1.6939,
+      "pct_finca": 12.4552,
+      "pct_parcela": 17.3574
+    },
+    {
+      "refcat": "16255A50909015",
+      "ha_dentro": 0.3021,
+      "pct_finca": 2.2212,
+      "pct_parcela": 11.3266
+    },
+    {
+      "refcat": "16255A51000079",
+      "ha_dentro": 0.0187,
+      "pct_finca": 0.1376,
+      "pct_parcela": 1.8081
+    },
+    {
+      "refcat": "16255A51000080",
+      "ha_dentro": 0.0164,
+      "pct_finca": 0.1203,
+      "pct_parcela": 0.7908
+    }
+  ],
+  "otras_parcelas": {
+    "27023A14100219": {
+      "superficie_calculada_m2": 18412.716965789285,
+      "superficie_catastro_m2": 18409.0
+    },
+    "38043A01700438": {
+      "superficie_calculada_m2": 1944105.3106171286,
+      "superficie_catastro_m2": 1944084.0
+    }
+  },
+  "finca_dudosa": {
+    "aceptada": false,
+    "superficie_ha": null,
+    "motivo": "Geometría no válida: Self-intersection[578150 4456150]"
+  }
+}

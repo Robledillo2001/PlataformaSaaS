@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Entorno virtual
+backend/.venv/
+
+# Variables privadas
+backend/.env
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Configuración de VS Code
+.vscode/
+
+# Otros entornos Python
+.venv/
+venv/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de otros editores
+.idea/
